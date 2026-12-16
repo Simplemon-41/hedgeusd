@@ -1,3 +1,5 @@
+![HedgeUSD banner](assets/banner-1280x640.png)
+
 # HedgeUSD — Proof-of-Hedge Synthetic Dollar
 
 A synthetic dollar backed by kHYPE and a live HYPE perp short on HyperCore, with backing proven onchain every block through Elysium precompiles. Built for the **Kinetiq Elysium Precompiles Hackathon** (Taikai), building window 21 Jan – 4 Feb 2027.
